@@ -1,10 +1,10 @@
 # Survived Dip
 
-[![make.fun](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280.svg)](https://make.fun/competitions/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
-[![rank](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/dankurniaone/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/rank.svg)](https://make.fun/competitions/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
-[![reward](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/dankurniaone/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/reward.svg)](https://make.fun/competitions/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
+[![make.fun](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280.svg)](https://make.fun/bounty/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
+[![rank](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/dankurniaone/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
+[![reward](https://make.fun/badge/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/dankurniaone/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280)
 
-A paper trading bot for the [make.fun competition](https://make.fun/competitions/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280). It trades paper SOL on a replay of pump.fun bonding curve events. No real money, no real wallet, no network calls.
+A paper trading bot for the [make.fun competition](https://make.fun/bounty/u-luna-dev-clean-pump-fun-6h-paper-trading-02211280). It trades paper SOL on a replay of pump.fun bonding curve events. No real money, no real wallet, no network calls.
 
 The bot looks for coins that ran up, fell 32 to 52 percent from their peak, and stayed alive. Alive means the real SOL reserve kept most of its peak, the price is still well above where the coin started, recent trades show buyers coming back, and the price has already bounced a little off its low. Coins that fall through their starting price while reserves drain get skipped. That pattern is usually a dump, not a dip.
 
